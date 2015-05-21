@@ -16,6 +16,7 @@ As you can see on the poorly drawn chart, we would each have our seperate branch
 
 ### A few useful git commands
 
+* `git rm <file>` removes \<file\> from your current branch and stages that change for the next commit
 * `git checkout <branch name>` switch to the branch \<branch name\> if it exists already locally
 * `git checkout -b <branch name>` create the local branch \<branch name\> and switch to it
 * `git pull` fetch the commits of the current branch from the corresponding branch in the global repo
