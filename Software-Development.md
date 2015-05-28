@@ -24,6 +24,7 @@ As you can see on the poorly drawn chart, we would each have our seperate branch
 * `git log` show the history of the current branch
 * `git push -u origin <branch name>` create the remote branch \<branch name\> and push the current branch into it, make sure that \<branch name\> is the name of the current branch or your remote branch will have a different name than your local.
 * `git push origin HEAD` push the changes of the current branch to the corresponding branch in the remote repo, if the current branch doesn't exist remotely this command will terminate with an error message.
+* `git merge master` merges the master branch into your current branch.
 
 For the last two commands alternatives exist, but I think these versions here are the safest.
 As you will see branches don't add much complexity, you just need to be aware on which branch you are currently
